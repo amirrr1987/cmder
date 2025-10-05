@@ -1,0 +1,16 @@
+# Ignore main binaries and executables
+bin/
+opt/
+*.exe
+*.dll
+*.map
+Cmder.exe
+Version*
+tmp/
+
+# Ignore vendor binaries except custom scripts or tools
+vendor/clink/*.exe
+vendor/clink/*.dll
+vendor/conemu-maximus5/*.exe
+vendor/conemu-maximus5/*.dll
+vendor/git-for-windows/
